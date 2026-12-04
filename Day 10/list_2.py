@@ -58,8 +58,9 @@ qis.insert(0, 50)
 # print(qis);
 
 
-# kis = [35,6,567,57,6,857,9,9,4,2,5,2,7,49,4,2,63];
-# mis = kis;
+kis = [35,6,567,57,6,857,9,9,4,2,5,2,7,49,4,2,63];
+mis = kis;
+print(kis is mis)
 
 # mis[0]= 99;
 
@@ -72,13 +73,15 @@ jis = [[2,2,4,5,67],788,4,3,5,7,8,8,9]
 
 # ois= jis[0:5]
 # ois = jis.copy();
+# print(ois is jis);
 # ois[4] = 50
 # ois[0][1] = 20
 # print(ois);
 # print(jis);
 
-# import copy
-# zis = copy.deepcopy(jis)
+import copy
+zis = copy.deepcopy(jis)
+print(zis is jis);
 
 # zis[4] = 50;
 # zis[0][1] = 20;

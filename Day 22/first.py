@@ -26,6 +26,7 @@ class Abc2:
 
 obj1 = Abc2("Pushpa Raj");
 obj1.func();
+# Abc2.func();
 
 # print("*****************")
 
